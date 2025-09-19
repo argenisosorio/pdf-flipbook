@@ -1,0 +1,12 @@
+================================
+Documentación para el Desarrollo
+================================
+
+-Archivo donde se configuran la mayoría de variables de configuración del
+proyecto: pdfjs/viewer.js
+
+-DEFAULT_URL es la variable en pdfjs/viewer.js donde va el nombre del archivo
+PDF que se va a mostrar por defecto.
+
+-Para probar correctamente el proyecto debe ser desplegado desde un servidor
+http.

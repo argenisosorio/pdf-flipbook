@@ -15,15 +15,16 @@
  * limitations under the License.
  */
 /* globals PDFJS, PDFBug, FirefoxCom, Stats, Cache, ProgressBar,
- DownloadManager, getFileName, getPDFFileNameFromURL,
- PDFHistory, Preferences, SidebarView, ViewHistory, Stats,
- PDFThumbnailViewer, URL, noContextMenuHandler, SecondaryToolbar,
- PasswordPrompt, PDFPresentationMode, PDFDocumentProperties, HandTool,
- Promise, PDFLinkService, PDFOutlineView, PDFAttachmentView,
- OverlayManager, PDFFindController, PDFFindBar, PDFViewer,
- PDFRenderingQueue, PresentationModeState, parseQueryString,
- RenderingStates, UNKNOWN_SCALE, DEFAULT_SCALE_VALUE,
- IGNORE_CURRENT_POSITION_ON_ZOOM: true */
+  DownloadManager, getFileName, getPDFFileNameFromURL,
+  PDFHistory, Preferences, SidebarView, ViewHistory, Stats,
+  PDFThumbnailViewer, URL, noContextMenuHandler, SecondaryToolbar,
+  PasswordPrompt, PDFPresentationMode, PDFDocumentProperties, HandTool,
+  Promise, PDFLinkService, PDFOutlineView, PDFAttachmentView,
+  OverlayManager, PDFFindController, PDFFindBar, PDFViewer,
+  PDFRenderingQueue, PresentationModeState, parseQueryString,
+  RenderingStates, UNKNOWN_SCALE, DEFAULT_SCALE_VALUE,
+  IGNORE_CURRENT_POSITION_ON_ZOOM: true
+*/
 
 'use strict';
 

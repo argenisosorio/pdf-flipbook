@@ -44,7 +44,7 @@
 
         // Manejar cambio de página desde la vista de miniaturas
         $(document).on('click','#thumbnailView a',function(){
-          $('.toolbar .pageNumber').trigger('change');
+            $('.toolbar .pageNumber').trigger('change');
         });
 
         // Cambiar página desde el selector numérico
